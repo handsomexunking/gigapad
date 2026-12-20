@@ -6,11 +6,15 @@ English · [简体中文](README_zh.md)
 
 GigaPad is a single-file Windows 10/11 x64 editor for opening, searching and editing multi-gigabyte text files and inspecting CSV data in a read-only grid.
 
-**420.5 KiB** · x86-64 / SSE2 · [Changelog](CHANGELOG.md) · [Windows compatibility audit](docs/compatibility.md)
+[![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-1763b6)](https://github.com/handsomexunking/gigapad/releases/tag/v1.0.0) [![Windows 10 / 11 x64](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-2563a7)](https://github.com/handsomexunking/gigapad/releases/latest/download/gigapad.exe) [![420.5 KiB](https://img.shields.io/badge/Size-420.5%20KiB-117864)](https://github.com/handsomexunking/gigapad/releases/latest/download/gigapad.exe) [![Downloads](https://img.shields.io/github/downloads/handsomexunking/gigapad/total?label=Downloads&color=117864)](https://github.com/handsomexunking/gigapad/releases) [![MIT](https://img.shields.io/badge/License-MIT-6654ab)](LICENSE)
+
+**[Download GigaPad for Windows x64](https://github.com/handsomexunking/gigapad/releases/latest/download/gigapad.exe)** · [SHA-256 checksum](https://github.com/handsomexunking/gigapad/releases/latest/download/SHA256SUMS.txt) · [Release notes](https://github.com/handsomexunking/gigapad/releases/latest)
+
+No installation required. The interface is in Simplified Chinese. [Changelog](CHANGELOG.md) · [Windows compatibility audit](docs/compatibility.md)
 
 ## Try it
 
-Open `gigapad.exe`, press **Ctrl+O** or drop a file onto the window. You can also run `.\build\gigapad.exe "D:\data\orders.csv"`. The interface is in Simplified Chinese. Files open as plain text. A `*` in the title marks unsaved changes. **Ctrl+S replaces the file at its original path**. Use a copy for your first test.
+Open `gigapad.exe`, press **Ctrl+O** or drop a file onto the window. From the folder containing the executable, you can also run `.\gigapad.exe "D:\data\orders.csv"`. Files open as plain text. A `*` in the title marks unsaved changes. **Ctrl+S replaces the file at its original path**. Use a copy for your first test.
 
 **Ctrl+Shift+C** pins the header and aligns the visible columns. Here the first data row on screen is physical line 12,000,000.
 
@@ -25,8 +29,8 @@ Both screenshots show the same synthetic shipment data. The benchmarks use separ
 ## Filter a file safely
 
 ~~~powershell
-.\build\gigapad.exe -r "D:\data\orders.csv"
-.\build\gigapad.exe "D:\data\orders.csv" --read-only
+.\gigapad.exe -r "D:\data\orders.csv"
+.\gigapad.exe "D:\data\orders.csv" --read-only
 ~~~
 
 Either flag works before or after the path. **Ctrl+Shift+R** or the status bar lock toggles protection. The title shows `[只读]` when locked. You can still navigate, copy, search, export and reinterpret the encoding. Use **Ctrl+Shift+S** to continue in an editable copy. Files with the Windows read-only attribute start locked and stay locked while that attribute is set.

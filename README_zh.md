@@ -6,11 +6,15 @@
 
 GigaPad 是面向 Windows 10/11 x64 的单文件大文本编辑器，可直接打开、搜索和修改数 GiB 的文件，也能用只读表格查看 CSV。
 
-**420.5 KiB** · x86-64 / SSE2 · [更新日志](CHANGELOG.md) · [Windows 兼容性审计](docs/compatibility.md)
+[![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-1763b6)](https://github.com/handsomexunking/gigapad/releases/tag/v1.0.0) [![Windows 10 / 11 x64](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-2563a7)](https://github.com/handsomexunking/gigapad/releases/latest/download/gigapad.exe) [![420.5 KiB](https://img.shields.io/badge/Size-420.5%20KiB-117864)](https://github.com/handsomexunking/gigapad/releases/latest/download/gigapad.exe) [![Downloads](https://img.shields.io/github/downloads/handsomexunking/gigapad/total?label=Downloads&color=117864)](https://github.com/handsomexunking/gigapad/releases) [![MIT](https://img.shields.io/badge/License-MIT-6654ab)](LICENSE)
+
+**[下载 GigaPad · Windows x64](https://github.com/handsomexunking/gigapad/releases/latest/download/gigapad.exe)** · [SHA-256 校验文件](https://github.com/handsomexunking/gigapad/releases/latest/download/SHA256SUMS.txt) · [版本说明](https://github.com/handsomexunking/gigapad/releases/latest)
+
+免安装，简体中文界面。[更新日志](CHANGELOG.md) · [Windows 兼容性审计](docs/compatibility.md)
 
 ## 快速使用
 
-双击 `gigapad.exe`，按 **Ctrl+O** 或将文件拖进窗口。命令行也可以直接运行 `.\build\gigapad.exe "D:\数据\订单.csv"`。界面使用简体中文，默认以纯文本模式打开。标题栏的 `*` 表示有未保存的修改。**Ctrl+S 会替换原路径上的文件**，首次试用建议使用副本。
+双击 `gigapad.exe`，按 **Ctrl+O** 或将文件拖进窗口。也可以在程序所在目录运行 `.\gigapad.exe "D:\数据\订单.csv"`。文件默认以纯文本模式打开。标题栏的 `*` 表示有未保存的修改。**Ctrl+S 会替换原路径上的文件**，首次试用建议使用副本。
 
 按 **Ctrl+Shift+C** 切换到 CSV 视图。下图已滚到第 12,000,000 行，第 1 行表头仍固定在顶部。
 
@@ -25,8 +29,8 @@ GigaPad 是面向 Windows 10/11 x64 的单文件大文本编辑器，可直接�
 ## 只读打开与筛选导出
 
 ~~~powershell
-.\build\gigapad.exe -r "D:\数据\订单.csv"
-.\build\gigapad.exe "D:\数据\订单.csv" --read-only
+.\gigapad.exe -r "D:\数据\订单.csv"
+.\gigapad.exe "D:\数据\订单.csv" --read-only
 ~~~
 
 两种参数均可放在路径前后。按 **Ctrl+Shift+R** 或点击状态栏的锁定状态即可切换。锁定时标题会显示 `[只读]`，仍可浏览、复制、查找、导出和重新解释编码。按 **Ctrl+Shift+S** 另存到新路径后可编辑副本。带 Windows 只读属性的文件自动锁定，保留该属性时无法直接解锁。
