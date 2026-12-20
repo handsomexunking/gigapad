@@ -1,0 +1,61 @@
+# Build products
+/build/
+/dist/
+*.exe
+*.o
+*.a
+*.d
+*.obj
+*.res
+*.pdb
+*.ilk
+
+# Generated data, local settings and temporary files
+*.csv
+*.csv.tmp
+*.tsv
+*.tmp
+*.log
+*.bak
+*.gp-tmp-*
+gigapad.ini
+*.ini.*.probe
+
+# Development tools and OS metadata
+*.py[cod]
+__pycache__/
+/.idea/
+/.vs/
+/.vscode/
+*.code-workspace
+*.swp
+*.swo
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.local.json
+credentials.json
+secrets.json
+.git-credentials
+
+# Private keys and certificates
+*.pem
+*.key
+*.pfx
+*.p12
+*.ppk
+
+# Private backups and crash dumps
+*.bundle
+*.dmp
+*.mdmp
+
+# Local development directories
+/.codex/
+/.agents/
+/.test_tmp/
